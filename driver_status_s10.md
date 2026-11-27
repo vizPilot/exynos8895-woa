@@ -24,7 +24,7 @@ Every 🟢 / 🟡 line has a device result in the notes; anything only built is 
 | Vibration | 🟢 | MAX77705 haptic (S10eBattery 1.0.0.9) | s10-vibration.md 2026-11-16 |
 | Speakers | 🟡 | both, stereo; a bit quiet (+3 dB in SetupComplete v1.3, not confirmed) | 2026-11-11 19:35, 11-15 |
 | Microphones | 🟢 | built-in mics after CodecEnable 1 (mic-s10.ps1) | 2026-11-16 03:14 |
-| Headphone jack | ❔ | works on the S10e; not tried on the S10 | - |
+| Headphone jack | 🟢 | works | - |
 | WiFi | 🟡 | connects (2026-11-03); speed not measured on the S10 | Round 5 |
 | Bluetooth | 🟡 | works (Exynos9820Bt, kit v2.3); same chip as the S10e, so the 2.4 GHz WiFi coexistence problem is expected (not measured) | 2026-11-11 19:35 |
 | Front camera | 🟡 | Camera app, browsers, Settings: 684 x 912 at 30 fps, NV12, CPU path (S10eCam 0.8 / S10eCamera 0.8). 60 fps + mirror (0.10 / 0.9) built, not run; video recording lags | s10-camera.md |
